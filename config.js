@@ -1,7 +1,7 @@
 /* ============ KORLANCE TEST CAMP - SETTINGS (edit only this file) ============ */
 window.CONFIG = {
   // 1) Paste your Google Apps Script Web App URL here (see README step 2). Leave "" for demo mode (nothing is saved).
-  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbxG7d9YzTntz0HnMdcS8uvRYFydvbi9Bztn2loN1iuys_AKlBw2V1Q-LZbJnDXTrRdr/exec",
+  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbz66tK1i73bacqY05u-EReAnK_gsKXKV4rUxMYoCXQV5lUhiZ8jrL85cRv2-AcSrUUe/exec",
 
   // 2) Code compiler (Judge0 CE). Public free server below. If it is slow/limited, see README to use your own key.
   JUDGE0_URL: "https://ce.judge0.com",
